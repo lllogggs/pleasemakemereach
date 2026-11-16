@@ -4245,6 +4245,15 @@
     "lon": 146.826697,
     "source": "ourairports"
   },
+  "pur": {
+    "city": "Parai, Santa Cruz",
+    "municipality": "Parai, Santa Cruz",
+    "airport": "Parai(Puerto Rico) Airport",
+    "country": "BO",
+    "lat": -17.690612,
+    "lon": -63.199016,
+    "source": "ourairports"
+  },
   "bvl": {
     "city": "Baures",
     "municipality": "Baures",
@@ -8366,10 +8375,10 @@
   "yyf": {
     "city": "Penticton",
     "municipality": "Penticton",
-    "airport": "Penticton Airport",
+    "airport": "Penticton Regional Airport",
     "country": "CA",
-    "lat": 49.46310043334961,
-    "lon": -119.60199737548828,
+    "lat": 49.4631,
+    "lon": -119.601997,
     "source": "ourairports"
   },
   "yyg": {
@@ -55769,8 +55778,8 @@
     "municipality": "Santiago",
     "airport": "Comodoro Arturo Merino Benítez International Airport",
     "country": "CL",
-    "lat": -33.393001556396484,
-    "lon": -70.78579711914062,
+    "lat": -33.390252,
+    "lon": -70.794697,
     "source": "ourairports"
   },
   "esr": {
@@ -55814,8 +55823,8 @@
     "municipality": "Futaleufu",
     "airport": "Futaleufú Airport",
     "country": "CL",
-    "lat": -43.189201,
-    "lon": -71.851097,
+    "lat": -43.188879,
+    "lon": -71.850775,
     "source": "ourairports"
   },
   "ugl": {
@@ -58371,15 +58380,6 @@
     "country": "BO",
     "lat": -19.543331,
     "lon": -65.723734,
-    "source": "ourairports"
-  },
-  "pur": {
-    "city": "Puerto Rico/Manuripi",
-    "municipality": "Puerto Rico/Manuripi",
-    "airport": "Puerto Rico Airport",
-    "country": "BO",
-    "lat": -11.107663,
-    "lon": -67.551155,
     "source": "ourairports"
   },
   "psz": {
