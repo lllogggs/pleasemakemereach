@@ -12129,8 +12129,8 @@
     "source": "ourairports"
   },
   "beb": {
-    "city": "Balivanich",
-    "municipality": "Balivanich",
+    "city": "Balivanich, Eilean Siar",
+    "municipality": "Balivanich, Eilean Siar",
     "airport": "Benbecula Airport",
     "country": "GB",
     "lat": 57.481098,
@@ -12156,8 +12156,8 @@
     "source": "ourairports"
   },
   "brr": {
-    "city": "Eoligarry",
-    "municipality": "Eoligarry",
+    "city": "Eoligarry, Eilean Siar",
+    "municipality": "Eoligarry, Eilean Siar",
     "airport": "Barra Airport",
     "country": "GB",
     "lat": 57.0228,
@@ -23719,8 +23719,8 @@
     "municipality": "Blacksburg",
     "airport": "Virginia Tech Montgomery Executive Airport",
     "country": "US",
-    "lat": 37.207599639899996,
-    "lon": -80.4077987671,
+    "lat": 37.2076,
+    "lon": -80.407799,
     "source": "ourairports"
   },
   "bce": {
@@ -39604,8 +39604,8 @@
     "municipality": "Maribor",
     "airport": "Maribor Edvard Rusjan Airport",
     "country": "SI",
-    "lat": 46.4799,
-    "lon": 15.6861,
+    "lat": 46.479861,
+    "lon": 15.686131,
     "source": "ourairports"
   },
   "pow": {
@@ -44059,8 +44059,8 @@
     "municipality": "Treasure Cay",
     "airport": "Treasure Cay Airport",
     "country": "BS",
-    "lat": 26.745300293,
-    "lon": -77.3912963867,
+    "lat": 26.7453,
+    "lon": -77.391296,
     "source": "ourairports"
   },
   "wkr": {
@@ -44248,8 +44248,8 @@
     "municipality": "Stella Maris",
     "airport": "Stella Maris Airport",
     "country": "BS",
-    "lat": 23.582317,
-    "lon": -75.268621,
+    "lat": 23.58303,
+    "lon": -75.268873,
     "source": "ourairports"
   },
   "myg": {
@@ -45110,16 +45110,16 @@
     "city": "Rurutu",
     "airport": "Rurutu Airport",
     "country": "PF",
-    "lat": -22.434099197387695,
-    "lon": -151.36099243164062,
+    "lat": -22.433593,
+    "lon": -151.36073,
     "source": "ourairports"
   },
   "tub": {
     "city": "Tubuai",
     "airport": "Tubuai Airport",
     "country": "PF",
-    "lat": -23.365400314331055,
-    "lon": -149.5240020751953,
+    "lat": -23.3654,
+    "lon": -149.524002,
     "source": "ourairports"
   },
   "rvv": {
@@ -45162,8 +45162,8 @@
     "municipality": "Apataki",
     "airport": "Apataki Airport",
     "country": "PF",
-    "lat": -15.5736,
-    "lon": -146.414993,
+    "lat": -15.57544,
+    "lon": -146.41313,
     "source": "ourairports"
   },
   "rea": {
@@ -45179,8 +45179,8 @@
     "city": "Fakarava",
     "airport": "Fakarava Airport",
     "country": "PF",
-    "lat": -16.054100036621094,
-    "lon": -145.65699768066406,
+    "lat": -16.054697,
+    "lon": -145.657934,
     "source": "ourairports"
   },
   "hhz": {
@@ -45196,16 +45196,16 @@
     "city": "Manihi",
     "airport": "Manihi Airport",
     "country": "PF",
-    "lat": -14.436800003051758,
-    "lon": -146.07000732421875,
+    "lat": -14.43536,
+    "lon": -146.068433,
     "source": "ourairports"
   },
   "gmr": {
     "city": "Totegegie",
     "airport": "Totegegie Airport",
     "country": "PF",
-    "lat": -23.07990074157715,
-    "lon": -134.88999938964844,
+    "lat": -23.079901,
+    "lon": -134.889999,
     "source": "ourairports"
   },
   "kkr": {
@@ -45265,24 +45265,24 @@
     "city": "Takapoto",
     "airport": "Takapoto Airport",
     "country": "PF",
-    "lat": -14.709500312805176,
-    "lon": -145.24600219726562,
+    "lat": -14.7095,
+    "lon": -145.246002,
     "source": "ourairports"
   },
   "axr": {
     "city": "Arutua",
     "airport": "Arutua Airport",
     "country": "PF",
-    "lat": -15.248299598693848,
-    "lon": -146.61700439453125,
+    "lat": -15.2483,
+    "lon": -146.617004,
     "source": "ourairports"
   },
   "mvt": {
     "city": "Mataiva",
     "airport": "Mataiva Airport",
     "country": "PF",
-    "lat": -14.8681001663208,
-    "lon": -148.7169952392578,
+    "lat": -14.872721,
+    "lon": -148.713997,
     "source": "ourairports"
   },
   "nuk": {
@@ -45308,8 +45308,8 @@
     "municipality": "Ahe Atoll",
     "airport": "Ahe Airport",
     "country": "PF",
-    "lat": -14.428099632263184,
-    "lon": -146.2570037841797,
+    "lat": -14.4281,
+    "lon": -146.257004,
     "source": "ourairports"
   },
   "khz": {
@@ -45335,8 +45335,8 @@
     "municipality": "Fakahina",
     "airport": "Fakahina Airport",
     "country": "PF",
-    "lat": -15.992259,
-    "lon": -140.164246,
+    "lat": -15.992087,
+    "lon": -140.164789,
     "source": "ourairports"
   },
   "rka": {
@@ -45378,8 +45378,8 @@
     "city": "Takaroa",
     "airport": "Takaroa Airport",
     "country": "PF",
-    "lat": -14.45580005645752,
-    "lon": -145.02499389648438,
+    "lat": -14.4558,
+    "lon": -145.024994,
     "source": "ourairports"
   },
   "kxu": {
@@ -45414,8 +45414,8 @@
     "municipality": "Hiva Oa Island",
     "airport": "Hiva Oa-Atuona Airport",
     "country": "PF",
-    "lat": -9.76879024506,
-    "lon": -139.011001587,
+    "lat": -9.765939,
+    "lon": -139.009715,
     "source": "ourairports"
   },
   "uap": {
@@ -45423,8 +45423,8 @@
     "municipality": "Ua Pou",
     "airport": "Ua Pou Airport",
     "country": "PF",
-    "lat": -9.35167,
-    "lon": -140.078003,
+    "lat": -9.347152,
+    "lon": -140.07986,
     "source": "ourairports"
   },
   "uah": {
@@ -45441,8 +45441,8 @@
     "municipality": "Motu Mute",
     "airport": "Bora Bora Airport",
     "country": "PF",
-    "lat": -16.444400787353516,
-    "lon": -151.75100708007812,
+    "lat": -16.444401,
+    "lon": -151.751007,
     "source": "ourairports"
   },
   "tti": {
@@ -45458,8 +45458,8 @@
     "city": "Rangiroa",
     "airport": "Rangiroa Airport",
     "country": "PF",
-    "lat": -14.954299926757812,
-    "lon": -147.66099548339844,
+    "lat": -14.9543,
+    "lon": -147.660995,
     "source": "ourairports"
   },
   "huh": {
@@ -45493,8 +45493,8 @@
     "city": "Maupiti",
     "airport": "Maupiti Airport",
     "country": "PF",
-    "lat": -16.42650032043457,
-    "lon": -152.24400329589844,
+    "lat": -16.4265,
+    "lon": -152.244003,
     "source": "ourairports"
   },
   "rfp": {
@@ -58799,19 +58799,19 @@
   "dti": {
     "city": "Diamantina",
     "municipality": "Diamantina",
-    "airport": "Diamantina Airport",
+    "airport": "Juscelino Kubitschek Airport",
     "country": "BR",
-    "lat": -18.232000351,
-    "lon": -43.650398254399995,
+    "lat": -18.232,
+    "lon": -43.650398,
     "source": "ourairports"
   },
   "diq": {
     "city": "Divinópolis",
     "municipality": "Divinópolis",
-    "airport": "Brigadeiro Cabral Airport",
+    "airport": "Brigadeiro Antônio Cabral Airport",
     "country": "BR",
-    "lat": -20.180700302124,
-    "lon": -44.870899200439,
+    "lat": -20.180574,
+    "lon": -44.870977,
     "source": "ourairports"
   },
   "jpe": {
