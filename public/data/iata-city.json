@@ -5512,6 +5512,24 @@
     "lon": 89.55014,
     "source": "ourairports"
   },
+  "het": {
+    "city": "Hohhot",
+    "municipality": "Hohhot",
+    "airport": "Hohhot Shengle International Airport",
+    "country": "CN",
+    "lat": 40.479722,
+    "lon": 111.573056,
+    "source": "ourairports"
+  },
+  "zzh": {
+    "city": "Zaozhuang",
+    "municipality": "Zaozhuang",
+    "airport": "Zaozhuang Yiyun Airport",
+    "country": "CN",
+    "lat": 34.9074,
+    "lon": 117.408,
+    "source": "ourairports"
+  },
   "zat": {
     "city": "Zhaotong",
     "municipality": "Zhaotong",
@@ -11814,8 +11832,8 @@
     "source": "ourairports"
   },
   "nqy": {
-    "city": "Newquay",
-    "municipality": "Newquay",
+    "city": "Newquay, Cornwall",
+    "municipality": "Newquay, Cornwall",
     "airport": "Cornwall Airport Newquay",
     "country": "GB",
     "lat": 50.440601,
@@ -25409,7 +25427,7 @@
   "cos": {
     "city": "Colorado Springs",
     "municipality": "Colorado Springs",
-    "airport": "City of Colorado Springs Municipal Airport",
+    "airport": "Colorado Springs Airport",
     "country": "US",
     "lat": 38.805801,
     "lon": -104.700996,
@@ -39910,8 +39928,8 @@
     "municipality": "Innsbruck",
     "airport": "Innsbruck Airport",
     "country": "AT",
-    "lat": 47.260201,
-    "lon": 11.344,
+    "lat": 47.260278,
+    "lon": 11.343889,
     "source": "ourairports"
   },
   "klu": {
@@ -61665,8 +61683,8 @@
     "municipality": "Charlotte Amalie",
     "airport": "Cyril E. King Airport",
     "country": "VI",
-    "lat": 18.337091,
-    "lon": -64.977251,
+    "lat": 18.337243,
+    "lon": -64.973349,
     "source": "ourairports"
   },
   "stx": {
@@ -73414,9 +73432,9 @@
     "source": "ourairports"
   },
   "ood": {
-    "city": "Koodaideri Mine",
-    "municipality": "Koodaideri Mine",
-    "airport": "Koodaideri Mine Airport",
+    "city": "Gudai Darri Mine",
+    "municipality": "Gudai Darri Mine",
+    "airport": "Gudai Darri Mine Airport",
     "country": "AU",
     "lat": -22.504291,
     "lon": 119.07683,
@@ -76267,15 +76285,6 @@
     "country": "CN",
     "lat": 36.524824,
     "lon": 114.424126,
-    "source": "ourairports"
-  },
-  "het": {
-    "city": "Hohhot",
-    "municipality": "Hohhot",
-    "airport": "Hohhot Baita International Airport",
-    "country": "CN",
-    "lat": 40.849658,
-    "lon": 111.824598,
     "source": "ourairports"
   },
   "huo": {
