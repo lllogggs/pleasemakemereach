@@ -12941,7 +12941,7 @@
   "osl": {
     "city": "Oslo (Gardermoen)",
     "municipality": "Oslo (Gardermoen)",
-    "airport": "Oslo-Gardermoen International Airport",
+    "airport": "Oslo Airport",
     "country": "NO",
     "lat": 60.193901,
     "lon": 11.1004,
@@ -23233,8 +23233,8 @@
     "municipality": "Naples",
     "airport": "Naples Municipal Airport",
     "country": "US",
-    "lat": 26.1525993347,
-    "lon": -81.7752990723,
+    "lat": 26.152599,
+    "lon": -81.775299,
     "source": "ourairports"
   },
   "apg": {
@@ -54471,7 +54471,7 @@
   "bjp": {
     "city": "Bragança Paulista",
     "municipality": "Bragança Paulista",
-    "airport": "Estadual Arthur Siqueira Airport",
+    "airport": "Arthur Siqueira State Airport",
     "country": "BR",
     "lat": -22.978822,
     "lon": -46.537131,
@@ -54649,8 +54649,8 @@
     "source": "ourairports"
   },
   "cxj": {
-    "city": "Caxias Do Sul",
-    "municipality": "Caxias Do Sul",
+    "city": "Caxias do Sul",
+    "municipality": "Caxias do Sul",
     "airport": "Hugo Cantergiani Regional Airport",
     "country": "BR",
     "lat": -29.197183,
